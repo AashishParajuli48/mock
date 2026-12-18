@@ -1,11 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Sign in · Northstar</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    
+<body class="login-page">
+  <main class="login-layout">
+    <section class="login-story">
+      <a class="brand brand-light" href="index.html"><span class="brand-mark">N</span><span>northstar</span></a>
+      <div class="story-copy"><span class="eyebrow">YOUR BUSINESS, IN FOCUS</span><h1>Make every day<br>count.</h1><p>A clear view of your sales, stock, and what’s next.</p></div>
+      <div class="story-footer">Simple tools for thoughtful growth <span>✦</span></div>
+    </section>
+    <section class="login-panel">
+      <div class="login-card">
+        <a class="brand brand-dark" href="index.html"><span class="brand-mark">N</span><span>northstar</span></a>
+        <span class="eyebrow">WELCOME BACK</span><h2>Sign in to your account</h2><p class="muted">Enter your details to continue to your workspace.</p>
+        <form id="login-form" class="login-form">
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <div class="label-row"><label for="password">Password</label><a href="#" class="text-link" id="forgot-link">Forgot password?</a></div>
+          <div class="password-field"><input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required minlength="4"><button class="show-password" type="button" aria-label="Show password">Show</button></div>
+          <label class="check-label"><input type="checkbox" name="remember"> <span>Keep me signed in</span></label>
+          <button class="button button-primary button-wide" type="submit">Sign in <span>→</span></button>
+          <p class="form-message" id="login-message" role="status" aria-live="polite"></p>
+        </form>
+        <p class="login-note">New to Northstar? <a href="home.html" class="text-link">Explore the dashboard</a></p>
+        <p class="demo-note">Demo interface · any valid email and password will work</p>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
 </body>
 </html>
